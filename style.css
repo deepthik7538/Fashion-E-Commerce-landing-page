@@ -84,6 +84,25 @@ nav a:hover{
     position: relative;
 }
 
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display:block
+}
+
+.image-label {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: brown;
+    color: white;
+    padding: 15px 25px;
+    font-size: 18px;
+    font-weight: bold;
+    z-index: 2;
+}
+
 @media (max-width: 768px) {
 
     nav {
