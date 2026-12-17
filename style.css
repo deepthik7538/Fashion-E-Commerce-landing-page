@@ -84,17 +84,6 @@ nav a:hover{
     position: relative;
 }
 
-.image-label {
-    position: absolute;
-    top: 15px;
-    right: 15px;
-    background-color: brown;
-    color: white;
-    padding: 10px 15px;
-    font-size: 14px;
-    font-weight: bold;
-}
-
 @media (max-width: 768px) {
 
     nav {
